@@ -1,4 +1,4 @@
-# CJAA – Chandra Juris and Associates
+# Chandra Juris and Associates
 
 A responsive, bilingual (English and Hindi) static website for GitHub Pages, built with semantic HTML, CSS, and vanilla JavaScript.
 
