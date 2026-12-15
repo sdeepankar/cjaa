@@ -52,6 +52,7 @@ html[data-theme=dark] .contact{background:#191f2b;border-color:var(--line)}html[
 .brand{min-width:0}.brand-text{min-width:0;max-width:250px}.brand-text strong{font-size:12px;letter-spacing:.015em;line-height:1.25}.brand-text small{font-size:8px;letter-spacing:.055em;line-height:1.35}.hero h1{max-width:700px;font-size:clamp(39px,5.3vw,66px)}
 @media(max-width:980px){.brand-text{max-width:170px}.brand-text strong{font-size:10px}.brand-text small{font-size:7px;letter-spacing:.03em}}
 @media(max-width:390px){.brand-text{max-width:128px}.brand-text strong{font-size:9px}.brand-text small{font-size:6.5px}.brand{gap:7px}}
+.art-watermark{font-size:clamp(92px,18vw,176px);letter-spacing:-.06em;white-space:nowrap}
 /* Keep content readable when JavaScript is unavailable; animation is progressive enhancement. */
 .reveal{opacity:1;transform:none}.js .reveal{opacity:1;transform:translateY(12px)}.js .reveal.visible{opacity:1;transform:translateY(0)}
 @media(max-width:980px){html:not(.js) .header{flex-wrap:wrap}html:not(.js) .menu-toggle{display:none}html:not(.js) .nav{position:static;order:5;flex-basis:100%;flex-wrap:wrap;opacity:1;visibility:visible;transform:none;padding:8px 0 0;border:0;box-shadow:none;background:transparent}html:not(.js) .nav a{padding:7px;border:0}}
