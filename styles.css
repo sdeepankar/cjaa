@@ -58,3 +58,11 @@ html[data-theme=dark] .contact{background:#191f2b;border-color:var(--line)}html[
 @media(max-width:980px){html:not(.js) .header{flex-wrap:wrap}html:not(.js) .menu-toggle{display:none}html:not(.js) .nav{position:static;order:5;flex-basis:100%;flex-wrap:wrap;opacity:1;visibility:visible;transform:none;padding:8px 0 0;border:0;box-shadow:none;background:transparent}html:not(.js) .nav a{padding:7px;border:0}}
 @media(max-width:980px){.header{gap:10px}.menu-toggle{display:grid;width:38px;min-width:38px;gap:5px;align-content:center;padding:0 10px}.menu-toggle span{height:1.5px;background:currentColor;width:100%;transition:transform .3s var(--curve)}.menu-toggle[aria-expanded=true] span:first-child{transform:translateY(3.2px) rotate(45deg)}.menu-toggle[aria-expanded=true] span:last-child{transform:translateY(-3.2px) rotate(-45deg)}.nav{position:absolute;top:calc(100% + 8px);left:0;right:0;display:flex;flex-direction:column;align-items:stretch;gap:0;padding:12px 18px 20px;background:var(--surface);border:1px solid var(--line);border-radius:13px;box-shadow:var(--shadow);opacity:0;visibility:hidden;transform:translateY(-10px);transition:opacity .3s var(--curve),transform .3s var(--curve),visibility .3s}.nav.open{opacity:1;visibility:visible;transform:translateY(0)}.nav a{padding:12px 4px;border-bottom:1px solid var(--line);font-size:13px}.nav a:last-child{border:0}}
 @media(max-width:760px){.services-grid{grid-template-columns:1fr;gap:28px}.back-to-top{right:15px;bottom:76px}.hero-name{margin-top:12px}}
+.scales .scale-beam,.scales .scale-pan{transform-box:view-box;will-change:transform}
+.scales .scale-beam{transform-origin:210px 112px;animation:scale-beam-sway 7s ease-in-out infinite}
+.scales .scale-pan-left{transform-origin:146px 112px;animation:scale-pan-left-sway 7s ease-in-out infinite}
+.scales .scale-pan-right{transform-origin:274px 112px;animation:scale-pan-right-sway 7s ease-in-out infinite}
+@keyframes scale-beam-sway{0%,100%{transform:rotate(-.45deg)}50%{transform:rotate(.45deg)}}
+@keyframes scale-pan-left-sway{0%,100%{transform:rotate(.3deg)}50%{transform:rotate(-.3deg)}}
+@keyframes scale-pan-right-sway{0%,100%{transform:rotate(-.3deg)}50%{transform:rotate(.3deg)}}
+@media(prefers-reduced-motion:reduce){.scales .scale-beam,.scales .scale-pan{animation:none!important;transform:none!important;will-change:auto}}

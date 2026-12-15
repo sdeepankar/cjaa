@@ -73,9 +73,18 @@
         <svg class="scales" viewBox="0 0 420 420" fill="none" aria-hidden="true">
           <circle cx="210" cy="210" r="166" stroke="currentColor" stroke-opacity=".18"/>
           <circle cx="210" cy="210" r="132" stroke="currentColor" stroke-opacity=".12"/>
-          <path d="M210 72v246M146 112h128M210 72l-64 40m64-40 64 40" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
-          <path d="m146 112-42 88m42-88 42 88m86-88-42 88m42-88 42 88" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
-          <path d="M82 200c5 34 26 52 64 52s59-18 64-52H82Zm128 0c5 34 26 52 64 52s59-18 64-52H210Z" stroke="currentColor" stroke-width="2" fill="currentColor" fill-opacity=".05"/>
+          <path d="M210 72v246" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+          <g class="scale-beam" stroke="currentColor" stroke-linecap="round">
+            <path d="M146 112h128M210 72l-64 40m64-40 64 40" stroke-width="2.4"/>
+          </g>
+          <g class="scale-pan scale-pan-left" stroke="currentColor" stroke-linecap="round">
+            <path d="m146 112-42 88m42-88 42 88" stroke-width="1.6"/>
+            <path d="M82 200c5 34 26 52 64 52s59-18 64-52H82Z" stroke-width="2" fill="currentColor" fill-opacity=".05"/>
+          </g>
+          <g class="scale-pan scale-pan-right" stroke="currentColor" stroke-linecap="round">
+            <path d="m274 112-42 88m42-88 42 88" stroke-width="1.6"/>
+            <path d="M210 200c5 34 26 52 64 52s59-18 64-52H210Z" stroke-width="2" fill="currentColor" fill-opacity=".05"/>
+          </g>
           <path d="M178 318h64m-52 16h40m-62 16h84" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
           <path d="M210 48v24" stroke="#C7A45A" stroke-width="3" stroke-linecap="round"/>
         </svg>
